@@ -14,4 +14,4 @@
   * TBD
 * Create RDS
 * Created EC2 instance for testing deployment
-  *  sudo docker run -v /app/config:/app/config^C--env CONFIG_PROP=config-aws-ticket-booking.properties -p 8080:8080 -p 5000:5000 --name conductor r0drigo/conductor-oss:3.21.12
+  *  sudo docker run -v /app/config:/app/config --env CONFIG_PROP=config-aws-ticket-booking.properties -p 8080:8080 -p 5000:5000 --name conductor r0drigo/conductor-oss:3.21.12
