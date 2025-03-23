@@ -1,3 +1,4 @@
+*NOTE: THIS WIKI IS NOT UP TO DATE, FOR FINAL DETAILS CONSULT THE REPORT*
 * Created a VPC
   * 2 public subnets
   * 2 private subnets without internet access (NAT is paid)
